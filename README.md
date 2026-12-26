@@ -41,6 +41,7 @@ Multi-agent-research-system/
 ├── app.py             # Streamlit user interface
 ├── pipeline.py        # Command-line research pipeline
 ├── tools.py           # Tavily search and webpage scraping tools
+├── pyproject.toml      # Project metadata and uv dependencies
 ├── requirements.txt   # Python dependencies
 ├── .env.example       # Required environment variable names
 ├── .gitignore
